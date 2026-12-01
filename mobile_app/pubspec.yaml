@@ -1,0 +1,31 @@
+name: weather_warn
+description: Weather forecasts and alerts for Taiwan and Japan.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+  flutter: '>=3.27.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Follow the version pinned by flutter_localizations in the installed SDK.
+  intl: any
+  flutter_svg: ^2.3.4
+  http: 1.6.0
+  html: 0.15.7
+  shared_preferences: 2.5.6
+  url_launcher: 6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/data/areas.json

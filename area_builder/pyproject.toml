@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weather-area-crawler"
+version = "1.0.0"
+description = "tenki.jp and CWA area hierarchy crawler"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.32,<3", "beautifulsoup4>=4.12,<5", "playwright>=1.49,<2"]
+
+[project.scripts]
+weather-areas = "area_crawler.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["area_crawler*"]
+
+[tool.setuptools.package-data]
+area_crawler = ["config/*.json"]

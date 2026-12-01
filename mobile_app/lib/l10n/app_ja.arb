@@ -1,0 +1,75 @@
+{
+  "@@locale": "ja",
+  "appTitle": "天気予報・警報",
+  "homeTitle": "ホーム",
+  "locationsTitle": "地点選択",
+  "referencesTitle": "参考情報",
+  "settingsTitle": "設定",
+  "addLocation": "地点を追加",
+  "noLocations": "地点が追加されていません",
+  "searchLocationHint": "地名を検索（例：東京、台北 信義）",
+  "clearSearch": "検索をクリア",
+  "allLocations": "すべて",
+  "noMatchingLocations": "該当する地点が見つかりません",
+  "alreadyAdded": "追加済み",
+  "addNamedLocation": "{name}を追加",
+  "removeLocation": "{name}を削除",
+  "sortLocations": "地点を並べ替え",
+  "finishSorting": "並べ替えを完了",
+  "sortHint": "右側のハンドルをドラッグして並べ替え、右上のチェックを押してください。",
+  "loadLocationsError": "地点を読み込めませんでした。areas.json とアセット設定を確認するか、後でもう一度お試しください。",
+  "saveLocationsError": "保存できませんでした。もう一度お試しください。",
+  "retry": "再試行",
+  "taiwan": "台湾",
+  "japan": "日本",
+  "officialWebsite": "公式サイト",
+  "appInformation": "アプリ紹介",
+  "cwaDescription": "台湾の天気予報・気象警報",
+  "dgpaDescription": "自然災害による出勤・通学停止情報",
+  "closureInformation": "出勤・通学停止情報",
+  "openLinkError": "リンクを開けませんでした。",
+  "languageTitle": "言語",
+  "followSystem": "端末の言語に合わせる",
+  "systemLanguageHint": "端末の優先言語を使用します。非対応の言語の場合は英語を使用します。",
+  "saveLanguageError": "言語設定を保存できませんでした。もう一度お試しください。",
+  "appearanceTitle": "カラーテーマ",
+  "lightTheme": "ライト",
+  "darkTheme": "ダーク",
+  "temperatureTitle": "温度の単位",
+  "celsius": "摂氏（°C）",
+  "fahrenheit": "華氏（°F）",
+  "saveSettingsError": "設定を保存できませんでした。もう一度お試しください。",
+  "locationRemoved": "{name}を削除しました",
+  "undo": "元に戻す",
+  "refreshWeather": "天気を更新",
+  "homeEmpty": "地点タブで地点を追加すると、天気が表示されます。",
+  "weatherLoadError": "天気を取得できませんでした。",
+  "weatherWarnings": "警報",
+  "highTemperature": "最高",
+  "lowTemperature": "最低",
+  "rainProbability": "降水確率",
+  "forecastLocation": "予報の代表地点",
+  "openWeatherSource": "天気予報の提供元を開く",
+  "finishAdding": "完了",
+  "locationAdded": "{name}を追加しました",
+  "@locationAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "viewAllWarnings": "すべて見る",
+  "noTaiwanWarnings": "発表中の気象警報・注意報はありません",
+  "noActiveWarnings": "発表中の警報・注意報はありません",
+  "affectedWarningAreas": "{count} 地域に警報・注意報",
+  "@affectedWarningAreas": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "earliestWarningImpact": "最も早い影響",
+  "highestWarningSeverity": "最高レベル"
+}

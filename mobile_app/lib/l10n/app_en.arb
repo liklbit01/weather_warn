@@ -1,0 +1,96 @@
+{
+  "@@locale": "en",
+  "appTitle": "Weather Forecast & Alerts",
+  "homeTitle": "Home",
+  "locationsTitle": "Locations",
+  "referencesTitle": "References",
+  "settingsTitle": "Settings",
+  "addLocation": "Add location",
+  "noLocations": "No locations added",
+  "searchLocationHint": "Search locations, e.g. 東京 or 台北 信義",
+  "clearSearch": "Clear search",
+  "allLocations": "All",
+  "noMatchingLocations": "No matching locations",
+  "alreadyAdded": "Already added",
+  "addNamedLocation": "Add {name}",
+  "removeLocation": "Remove {name}",
+  "sortLocations": "Sort locations",
+  "finishSorting": "Finish sorting",
+  "sortHint": "Drag the handles on the right to reorder, then tap the check mark.",
+  "loadLocationsError": "Could not load locations. Check areas.json and the asset configuration, or try again later.",
+  "saveLocationsError": "Could not save changes. Please try again.",
+  "retry": "Retry",
+  "taiwan": "Taiwan",
+  "japan": "Japan",
+  "@addNamedLocation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@removeLocation": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "officialWebsite": "Website",
+  "appInformation": "App",
+  "cwaDescription": "Taiwan weather forecasts and warnings",
+  "dgpaDescription": "Work and school closures due to natural disasters",
+  "closureInformation": "Closure information",
+  "openLinkError": "Could not open the link.",
+  "languageTitle": "Language",
+  "followSystem": "Follow device language",
+  "systemLanguageHint": "Use the primary device language. Unsupported languages use English.",
+  "saveLanguageError": "Could not save the language. Please try again.",
+  "appearanceTitle": "Color theme",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "temperatureTitle": "Temperature unit",
+  "celsius": "Celsius (°C)",
+  "fahrenheit": "Fahrenheit (°F)",
+  "saveSettingsError": "Could not save settings. Please try again.",
+  "locationRemoved": "Removed {name}",
+  "undo": "Undo",
+  "@locationRemoved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "refreshWeather": "Refresh weather",
+  "homeEmpty": "Add locations on the Locations tab to see their weather.",
+  "weatherLoadError": "Could not load weather.",
+  "weatherWarnings": "Weather warnings",
+  "highTemperature": "High",
+  "lowTemperature": "Low",
+  "rainProbability": "Rain probability",
+  "forecastLocation": "Forecast location",
+  "openWeatherSource": "Open weather forecast source",
+  "finishAdding": "Done",
+  "locationAdded": "Added {name}",
+  "@locationAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "viewAllWarnings": "View all",
+  "noTaiwanWarnings": "No active weather warnings or advisories",
+  "noActiveWarnings": "No active warnings or advisories",
+  "affectedWarningAreas": "{count} affected areas",
+  "@affectedWarningAreas": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "earliestWarningImpact": "Earliest impact",
+  "highestWarningSeverity": "Highest severity"
+}

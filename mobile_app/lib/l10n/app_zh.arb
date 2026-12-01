@@ -1,0 +1,75 @@
+{
+  "@@locale": "zh",
+  "appTitle": "天氣預報警報",
+  "homeTitle": "主畫面",
+  "locationsTitle": "地點選擇",
+  "referencesTitle": "參考資料",
+  "settingsTitle": "設定",
+  "addLocation": "添加地點",
+  "noLocations": "尚未添加地點",
+  "searchLocationHint": "搜尋地名，例如：東京、台北 信義",
+  "clearSearch": "清除搜尋",
+  "allLocations": "全部",
+  "noMatchingLocations": "找不到符合的地點",
+  "alreadyAdded": "已添加",
+  "addNamedLocation": "添加 {name}",
+  "removeLocation": "移除 {name}",
+  "sortLocations": "排序地點",
+  "finishSorting": "完成排序",
+  "sortHint": "拖曳右側把手來排序，完成後點右上角勾號。",
+  "loadLocationsError": "無法載入地點，請確認 areas.json 與 assets 設定，或稍後重試。",
+  "saveLocationsError": "儲存失敗，請重試。",
+  "retry": "重試",
+  "taiwan": "台灣",
+  "japan": "日本",
+  "officialWebsite": "官網",
+  "appInformation": "APP介紹",
+  "cwaDescription": "台灣天氣預報與警特報",
+  "dgpaDescription": "天然災害停止上班及上課情形",
+  "closureInformation": "停班停課資訊",
+  "openLinkError": "無法開啟連結。",
+  "languageTitle": "語言",
+  "followSystem": "跟隨手機設定",
+  "systemLanguageHint": "使用手機的主要語言；不支援的語言一律使用英文。",
+  "saveLanguageError": "無法儲存語言設定，請重試。",
+  "appearanceTitle": "顏色設定",
+  "lightTheme": "淺色",
+  "darkTheme": "深色",
+  "temperatureTitle": "溫度設定",
+  "celsius": "攝氏（°C）",
+  "fahrenheit": "華氏（°F）",
+  "saveSettingsError": "無法儲存設定，請重試。",
+  "locationRemoved": "已移除 {name}",
+  "undo": "復原",
+  "refreshWeather": "更新天氣",
+  "homeEmpty": "請到地點選擇頁添加地點，即可查看天氣。",
+  "weatherLoadError": "無法載入天氣。",
+  "weatherWarnings": "警報",
+  "highTemperature": "最高",
+  "lowTemperature": "最低",
+  "rainProbability": "降雨機率",
+  "forecastLocation": "預報代表地點",
+  "openWeatherSource": "開啟天氣預報來源",
+  "finishAdding": "完成",
+  "locationAdded": "已加入 {name}",
+  "@locationAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "viewAllWarnings": "查看全部",
+  "noTaiwanWarnings": "目前無天氣警特報",
+  "noActiveWarnings": "目前無警報或注意報",
+  "affectedWarningAreas": "{count} 個分區有警報或注意報",
+  "@affectedWarningAreas": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "earliestWarningImpact": "最早影響",
+  "highestWarningSeverity": "最高等級"
+}
